@@ -4,7 +4,8 @@ Template matching is an algorithm that can be used for object-detections in gray
 The algorithm computes the probability to find one (or several) template images provided by the user into a larger image.
 
 The menu bar on the right side links the different wiki sections with instructions for installations, and video tutorial.  
-Refer to the [implementation in Fiji](https://github.com/LauLauThom/MultiTemplateMatching) for more in-depth documentation about the method.   
+Refer to the [implementation in Fiji](https://github.com/LauLauThom/MultiTemplateMatching) for more in-depth documentation about the method.  
+This workflow relies on the associated python package [Multi-Template-Matching](https://pypi.org/project/Multi-Template-Matching).  
 
 
 
