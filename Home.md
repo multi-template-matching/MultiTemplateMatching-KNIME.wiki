@@ -4,7 +4,7 @@ Template matching is an algorithm that can be used for object-detections in gray
 The algorithm computes the probability to find one (or several) template images provided by the user into a larger image.
 
 The menu bar on the right side links the different wiki sections with instructions for installations, and video tutorial.  
-Refer to the [implementation in Fiji](https://github.com/LauLauThom/MultiTemplateMatching) for more in-depth documentation about the method.  
+Refer to the [implementation in Fiji](https://github.com/multi-template-matching/MultiTemplateMatching) for more in-depth documentation about the method.  
 This workflow relies on the associated python package [Multi-Template-Matching](https://pypi.org/project/Multi-Template-Matching).  
 
 
@@ -27,12 +27,12 @@ Digital Biomedical Imaging Systems AG
 Freiburger Str. 3  
 75179 Pforzheim  
 
-<img src="https://github.com/LauLauThom/MultiTemplateMatching-Python/blob/master/images/Acquifer_Logo_60k_cmyk_300dpi.png" alt="Acquifer logo" width="400" height="80">     
+<img src="https://github.com/multi-template-matching/MultiTemplateMatching-Python/blob/master/images/Acquifer_Logo_60k_cmyk_300dpi.png" alt="Acquifer logo" width="400" height="80">     
 
 ## Funding
 This project has received funding from the European Union’s Horizon 2020 research and innovation program under the Marie Sklodowska-Curie grant agreement No 721537 ImageInLife.  
 
 <p float="left">
-<img src="https://github.com/LauLauThom/MultiTemplateMatching-Python/blob/master/images/ImageInlife.png" alt="ImageInLife" width="130" height="100">
-<img src="https://github.com/LauLauThom/MultiTemplateMatching-Python/blob/master/images/MarieCurie.jpg" alt="MarieCurie" width="130" height="130">
+<img src="https://github.com/multi-template-matching/MultiTemplateMatching-Python/blob/master/images/ImageInlife.png" alt="ImageInLife" width="130" height="100">
+<img src="https://github.com/multi-template-matching/MultiTemplateMatching-Python/blob/master/images/MarieCurie.jpg" alt="MarieCurie" width="130" height="130">
 </p>
