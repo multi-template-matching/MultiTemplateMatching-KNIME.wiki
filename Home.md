@@ -12,9 +12,8 @@ This workflow relies on the associated python package [Multi-Template-Matching](
 ## Citation
 If you use this implementation for your research, please cite:
   
-_Multi-Template Matching: a versatile tool for object-localization in microscopy images;_  
-_Laurent SV Thomas, Jochen Gehrig_  
-_bioRxiv 619338; doi: https://doi.org/10.1101/619338_
+Thomas, L.S.V., Gehrig, J. _Multi-template matching: a versatile tool for object-localization in microscopy images_.  
+BMC Bioinformatics 21, 44 (2020). https://doi.org/10.1186/s12859-020-3363-7
 
 ## Licence
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />The content of this wiki (including illustrations and videos) is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
