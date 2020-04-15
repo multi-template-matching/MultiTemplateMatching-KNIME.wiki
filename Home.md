@@ -19,12 +19,7 @@ BMC Bioinformatics 21, 44 (2020). https://doi.org/10.1186/s12859-020-3363-7
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />The content of this wiki (including illustrations and videos) is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
 ## Origin of the work
-This work has been part of the PhD project of **Laurent Thomas** under supervision of **Dr. Jochen Gehrig** at:  
-  
-ACQUIFER a division of DITABIS AG  
-Digital Biomedical Imaging Systems AG  
-Freiburger Str. 3  
-75179 Pforzheim  
+This work has been part of the PhD project of **Laurent Thomas** under supervision of **Dr. Jochen Gehrig** at ACQUIFER.  
 
 <img src="https://github.com/multi-template-matching/MultiTemplateMatching-Python/blob/master/images/Acquifer_Logo_60k_cmyk_300dpi.png" alt="Acquifer logo" width="400" height="80">     
 
